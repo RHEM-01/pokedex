@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b030c965-38fd-40d3-b206-2204e6df1d04" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/app/(tabs)/_layout.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/(tabs)/explore.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/(tabs)/index.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/modal.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/external-link.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/haptic-tab.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/hello-wave.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/parallax-scroll-view.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/themed-text.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/themed-view.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/ui/collapsible.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/ui/icon-symbol.ios.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/ui/icon-symbol.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/constants/theme.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hooks/use-color-scheme.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hooks/use-color-scheme.web.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hooks/use-theme-color.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/reset-project.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="5.367975392535645E-106" />
+      <entry key="MS500" value="8.837985335582405E-22" />
+      <entry key="S2" value="6.3988910313701975E-6" />
+      <entry key="S5" value="0.0121420000642978" />
+      <entry key="S10" value="0.17469908190479597" />
+      <entry key="S30" value="1.5477411046500462" />
+      <entry key="S60" value="3.3351570914313085" />
+      <entry key="M2" value="5.838910689087629" />
+      <entry key="M5" value="10.855460483112545" />
+      <entry key="M10" value="14.68202576932138" />
+      <entry key="M15" value="16.43995590424365" />
+      <entry key="M30" value="18.523596479751163" />
+      <entry key="H1" value="19.707989849802406" />
+      <entry key="H2" value="20.33990294776834" />
+      <entry key="H4" value="20.666345086355907" />
+      <entry key="D1" value="20.943882717907115" />
+      <entry key="W1" value="20.99197070584766" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000083167782" />
+      <entry key="S10" value="1.0002883882533238" />
+      <entry key="S30" value="1.0666947458278555" />
+      <entry key="S60" value="1.3400662955679572" />
+      <entry key="M2" value="2.5542165328569872" />
+      <entry key="M5" value="6.830535844655614" />
+      <entry key="M10" value="10.558724508298855" />
+      <entry key="M15" value="12.324917007209464" />
+      <entry key="M30" value="14.44692329510282" />
+      <entry key="H1" value="15.664267695087396" />
+      <entry key="H2" value="16.31661231460307" />
+      <entry key="H4" value="16.6543313970879" />
+      <entry key="D1" value="16.941828312426388" />
+      <entry key="W1" value="16.9916759301147" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.53284938860406E-4" />
+      <entry key="MS500" value="0.2306856231634496" />
+      <entry key="S2" value="0.6930386688470961" />
+      <entry key="S5" value="0.8724472721674679" />
+      <entry key="S10" value="1.0768408368304883" />
+      <entry key="S30" value="2.5116332644184554" />
+      <entry key="S60" value="4.577949610652708" />
+      <entry key="M2" value="8.3071959350414" />
+      <entry key="M5" value="17.616052745482918" />
+      <entry key="M10" value="25.190901352116498" />
+      <entry key="M15" value="28.7269169061834" />
+      <entry key="M30" value="32.94868650379447" />
+      <entry key="H1" value="35.36051719397794" />
+      <entry key="H2" value="36.6504236621208" />
+      <entry key="H4" value="37.31757326859584" />
+      <entry key="D1" value="37.88518567291508" />
+      <entry key="W1" value="37.98357138279251" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3FgrU1ZvAHA21g9En0uaL4G8NFr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "/opt/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b030c965-38fd-40d3-b206-2204e6df1d04" name="Changes" comment="" />
+      <created>1782507570655</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782507570655</updated>
+      <workItem from="1782507586666" duration="971000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
