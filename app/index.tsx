@@ -1,4 +1,4 @@
-import { getTypeColor } from "@/lib/utils";
+import { capitalizeTxt, getTypeColor } from "@/lib/utils";
 import clsx from "clsx";
 import { Link } from "expo-router";
 import { useEffect, useState } from "react";
@@ -54,9 +54,11 @@ export default function Index() {
               )}
             >
               <View className="flex flex-col items-center">
-                <Text className="text-2xl font-bold">{pokemon.name}</Text>
+                <Text className="text-2xl font-bold">
+                  {capitalizeTxt(pokemon.name)}
+                </Text>
                 <Text className="text-lg text-gray-500">
-                  {pokemon.types[0].type.name}
+                  {capitalizeTxt(type)}
                 </Text>
               </View>
 
